@@ -1,0 +1,116 @@
+/*
+    | ESTILO (CSS)
+    |
+    | - Reset básico para remover os estilos padrão do navegador.
+    | - Layout simples usando Flexbox.
+*/
+
+/* ===== RESET BÁSICO ===== */
+
+/* O seletor * aplica a regra a TODOS os elementos da página. */
+* {
+    /* Remove as margens e espaçamentos que o navegador coloca por padrão. */
+    margin: 0;
+    padding: 0;
+
+    /* Faz padding e border NÃO aumentarem o tamanho total do elemento. */
+    box-sizing: border-box;
+}
+
+/* ===== PÁGINA ===== */
+
+body {
+    /* Fonte simples já disponível em qualquer sistema. */
+    font-family: sans-serif;
+    color: #333333;
+    background-color: #F0F2F5;
+
+    /* Flexbox para empilhar e centralizar o conteúdo na horizontal. */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    /* Garante que o body ocupe pelo menos a altura toda da tela. */
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* ===== CABEÇALHO ===== */
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* ===== CARTÃO CENTRAL ===== */
+
+/* O <main> vira um "cartão" branco no centro da tela. */
+main {
+    background-color: #FFFFFF;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+
+    /* Ocupa toda a largura disponível, mas sem passar de 400px. */
+    width: 100%;
+    max-width: 400px;
+    margin-top: 40px;
+}
+
+/* ===== FORMULÁRIO ===== */
+
+form {
+    /* Empilha os campos um embaixo do outro. */
+    display: flex;
+    flex-direction: column;
+
+    /* Espaço entre cada campo do formulário. */
+    gap: 15px;
+}
+
+/* Cada <div> agrupa um label com o seu input. */
+form div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+label {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+button {
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    background-color: #4a6cf7;
+    color: #fff;
+    font-size: 15px;
+
+    /* Mostra a "mãozinha" ao passar o mouse por cima. */
+    cursor: pointer;
+}
+
+/* Escurece um pouco o botão quando o mouse está sobre ele. */
+button:hover {
+    background-color: #3B57D0;
+}
+
+/* ===== RODAPÉ E LINKS ===== */
+
+footer {
+    margin-top: 20px;
+    text-align: center;
+}
+
+a {
+    color: #4A6CF7;
+}
